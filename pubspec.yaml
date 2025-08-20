@@ -1,0 +1,35 @@
+name: prime_plots
+description: A real estate website for land plots
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+ # intl: ^0.19.0
+  supabase_flutter: ^2.1.0
+  flutter_dotenv: ^5.1.0
+  intl: ^0.19.0
+  cached_network_image: ^3.3.0
+  flutter_svg: ^2.0.10       
+  provider: ^6.1.2 
+  flutter_hooks: ^0.20.5     # cleaner state handling
+  animations: ^2.0.11        # smooth plot selection animations
+  google_fonts: ^6.2.1  
+  vector_math: ^2.1.4 
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+
+flutter:
+  uses-material-design: true
+ 
+  
