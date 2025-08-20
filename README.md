@@ -1,3 +1,3 @@
 # estate_app
 
-A new Flutter project.
+A Simple Real Estate Flutter project.
